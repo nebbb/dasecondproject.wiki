@@ -1,6 +1,6 @@
 ## Tweets
 * Users can post a tweet
-* Users can delete a tweet
+* Users can edit / delete a tweet
 
 ## Followers
 * Users can follow one another
